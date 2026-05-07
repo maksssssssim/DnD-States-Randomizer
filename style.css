@@ -1,0 +1,73 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main_container {
+    width: 50vw;
+    height: 80vh;
+    background-color: #8d917a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+    border-radius: 20px;
+}
+
+.main_content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.states_container {
+    width: 70%;
+    padding: 20px;
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: minmax(20px, auto);
+    grid-column-gap: 20px;
+    grid-row-gap: 20px;
+}
+
+.states_result, .states_array {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3c3a33;
+}
+
+.states_result {
+    font-size: 46px;
+    font-weight: 600;
+}
+
+.states_array {
+    font-size: 14px;
+}
+
+button {
+    margin-top: 30px;
+    width: 200px;
+    border-radius: 14px;
+    padding: 10px 20px;
+    background-color: #6c6960;
+    color: #ecede8;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+button:hover {
+    background-color: #3c3a33;
+}
+
